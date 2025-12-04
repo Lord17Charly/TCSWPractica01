@@ -13,7 +13,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class ConexionDB {
 
@@ -25,7 +25,7 @@ public class ConexionDB {
         }
         return cx;
     }
-    private String url = "jdbc:postgresql://localhost:5432/ejemplo";
+    private String url = "jdbc:postgresql://localhost:5433/ejemplo";
     private String usr = "postgres";
     private String pwd = "postgres";
     private Connection con;
@@ -33,7 +33,7 @@ public class ConexionDB {
     private ConexionDB() {
 
         try {
-            //Debemos sacar la declarion de variables fuera del codigo
+            
             con = DriverManager.getConnection(url, usr, pwd);
             Logger.getLogger(ConexionDB.class.getName()).log(Level.INFO, "Se conecto");
 

@@ -9,13 +9,13 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class DespedidaI implements IMensaje{
 
     @Override
     public void imrpimir() {
-           Logger.getLogger(DespedidaI.class.getName()).log(Level.INFO, "Adios ...");
+           Logger.getLogger(DespedidaI.class.getName()).log(Level.INFO, "Adios");
 
     }
     

@@ -4,10 +4,6 @@
  */
 package org.uv.tcswpractica01;
 
-/**
- *
- * @author leo
- */
 public interface IMensaje {
     public void imrpimir();
     

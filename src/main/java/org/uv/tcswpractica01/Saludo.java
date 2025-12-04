@@ -9,7 +9,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class Saludo extends Mensaje {
 

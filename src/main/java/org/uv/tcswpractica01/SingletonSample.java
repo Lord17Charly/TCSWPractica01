@@ -9,17 +9,17 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class SingletonSample {
     private static SingletonSample instancia=null;
     public static int a;
     public static void principal(){
-           Logger.getLogger(SingletonSample.class.getName()).log(Level.INFO, "Metodo");
+           Logger.getLogger(SingletonSample.class.getName()).log(Level.INFO, "metodo");
     }
     static{
-        //Investigar
-        Logger.getLogger(SingletonSample.class.getName()).log(Level.INFO, "Bloque");
+        
+        Logger.getLogger(SingletonSample.class.getName()).log(Level.INFO, "bloque");
 
     }
     

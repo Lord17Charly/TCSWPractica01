@@ -2,7 +2,7 @@ package org.uv.tcswpractica01;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public abstract class Mensaje {
     public void imprimir (){

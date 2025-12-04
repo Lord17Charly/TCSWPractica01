@@ -9,13 +9,13 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class Despedida extends Mensaje {
 
     @Override
     public void msg() {
 
-        Logger.getLogger(Despedida.class.getName()).log(Level.INFO, "Adios...");
+        Logger.getLogger(Despedida.class.getName()).log(Level.INFO, "Adios");
     }
 }

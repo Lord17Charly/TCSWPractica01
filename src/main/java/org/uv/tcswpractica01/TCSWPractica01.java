@@ -6,19 +6,19 @@ import java.util.logging.Logger;
 
 /**
  *º
- * @author leo
+ * @author carlos
  */
 public class TCSWPractica01 {
 
     public static void main(String[] args) {
         ConexionDB con = ConexionDB.getInstance();
-        String sql = "insert into empleados (clave,nombre,direccion,telefono ) values"
-                + "('41','Gabriel', 'Av. 333', '777')";
+        String sql = "ingrese in empleados ( clave,nombre,direccion,telefono )"
+                + "('40','Gabrel', 'Av. 233', '717')";
         boolean res=con.exectute(sql);
         if(res)
-            Logger.getLogger(TCSWPractica01.class.getName()).log(Level.INFO, "SE GUARDO");
+            Logger.getLogger(TCSWPractica01.class.getName()).log(Level.INFO, "se Guardo");
         else
-            Logger.getLogger(TCSWPractica01.class.getName()).log(Level.INFO, " no SE GUARDO");
+            Logger.getLogger(TCSWPractica01.class.getName()).log(Level.INFO, " no se Guardo");
 
             
     }

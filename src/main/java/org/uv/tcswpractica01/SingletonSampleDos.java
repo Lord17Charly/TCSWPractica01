@@ -6,7 +6,7 @@ package org.uv.tcswpractica01;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class SingletonSampleDos {
    private static SingletonSampleDos sin = null;

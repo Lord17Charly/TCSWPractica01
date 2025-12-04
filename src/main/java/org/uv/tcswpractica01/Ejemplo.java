@@ -6,7 +6,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author leo
+ * @author carlos
  */
 public class Ejemplo {
 int a; 
@@ -22,7 +22,7 @@ public Ejemplo(int a, int b){
 }
 public void suma(){
     int c = a + b;
-        Logger.getLogger(Ejemplo.class.getName()).log(Level.INFO, "Suma{0}",c);
+        Logger.getLogger(Ejemplo.class.getName()).log(Level.INFO, "suma{0}",c);
 }
 
 }
